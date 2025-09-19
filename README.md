@@ -1,49 +1,32 @@
-# 🚀 Dynamic Messe Stand V4
-**Bertrandt Interactive Display System**
+Dynamic Messe Stand V4 - Hauptanwendung С ВЕБ-СЕРВЕРОМ
+Bertrandt Interactive Display System mit Remote-Zugriff
 
-## 📋 Übersicht
-✅ Behobene Probleme:
+Project Lead Developer: Marvin Mayer, Orysia Bohachevska, Akash Guarav
+AI Assistant: Claude (Anthropic)
+Company: Bertrandt AG
+Version: 4.1.0
+Created: 2025
 
-Bilderspeicherung im Creator:
+Description:
+Professional Touch-Interface für interaktive Messestände mit:
+- Hardware-Integration (ESP32, Arduino GIGA)
+- Live-Demo Präsentationsmodus mit Vollbild-Support
+- Drag & Drop Slide Creator mit Bild-Unterstützung  
+- Web-basierte Remote-Steuerung für Tablets/Smartphones
+- PowerPoint-ähnlicher Slide Renderer
+- Bertrandt Corporate Design Theme System
 
-Bilder werden jetzt korrekt in data/images/ gespeichert
-PIL-Images werden als Referenz gespeichert für bessere Performance
-Automatische Pfadverwaltung und Backup-System
+Features:
+✅ Multi-Monitor Support (24" RTC optimiert)
+✅ Canvas-basierter Slide Editor mit Drag & Drop
+✅ Automatische Bild-Speicherung und -Wiederherstellung
+✅ Web-Server für Remote-Präsentationen
+✅ Hardware-Synchronisation über Serial/UDP
+✅ Responsive Theme System (Dark/Light Mode)
+✅ Auto-Save Funktionalität
+✅ Vollbild-Präsentationsmodus
 
-
-Vollbild-Modus für Demo:
-
-Neue Vollbild-Präsentationsansicht mit Tastatursteuerung
-Synchronisation zwischen normalem und Vollbild-Modus
-Touch-freundliche Bedienung
-
-
-Symbol- und Emoji-Panel:
-
-Erweiterte Toolbox mit Satzzeichen: . , ; : ! ? - – — ...
-Mathematische Symbole: ± × ÷ = ≠ ≤ ≥ ∞ ∑ √
-Emoji-Unterstützung: 😀 😊 👍 ❤️ 🎉 🚗 🏠 💡 📱 ⭐
-Einfache Einfügung in aktive Textfelder
-
-
-Tablet-Fernsteuerung:
-
-HTTP-Server auf Port 8080
-Responsive Web-Interface für Tablets
-Touch-Gesten (Wischen) für Navigation
-Echtzeit-Synchronisation
-QR-Code-freundliche URL
-
-
-
-📱 Tablet-Interface Features:
-
-Touch-Navigation: Wischen nach links/rechts für Folien-Navigation
-Tastatursteuerung: Pfeiltasten, Leertaste, ESC, F5, Zahlen 1-9
-Auto-Refresh: Automatische Synchronisation alle 3 Sekunden
-Responsive Design: Optimiert für verschiedene Bildschirmgrößen
-Bilderunterstützung: Anzeige von Creator-Bildern im Tablet-Interface
-
+© 2025 Bertrandt AG - Developed by M.Mayer, O.Bohachevska, A.Gaurav, AI assistance
 ## 🏗️ Projektstruktur
 ```
 ├── main.py                 # Hauptanwendung
