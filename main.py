@@ -1,7 +1,34 @@
 #!/usr/bin/env python3
 """
-Dynamic Messe Stand V4 - Главное приложение С ВЕБ-СЕРВЕРОМ
+Dynamic Messe Stand V4 - Hauptanwendung С ВЕБ-СЕРВЕРОМ
 Bertrandt Interactive Display System mit Remote-Zugriff
+
+Project Lead Developer: Marvin Mayer, Orysia Bohachevska, Akash Guarav
+AI Assistant: Claude (Anthropic)
+Company: Bertrandt AG
+Version: 4.1.0
+Created: 2025
+
+Description:
+Professional Touch-Interface für interaktive Messestände mit:
+- Hardware-Integration (ESP32, Arduino GIGA)
+- Live-Demo Präsentationsmodus mit Vollbild-Support
+- Drag & Drop Slide Creator mit Bild-Unterstützung  
+- Web-basierte Remote-Steuerung für Tablets/Smartphones
+- PowerPoint-ähnlicher Slide Renderer
+- Bertrandt Corporate Design Theme System
+
+Features:
+✅ Multi-Monitor Support (24" RTC optimiert)
+✅ Canvas-basierter Slide Editor mit Drag & Drop
+✅ Automatische Bild-Speicherung und -Wiederherstellung
+✅ Web-Server für Remote-Präsentationen
+✅ Hardware-Synchronisation über Serial/UDP
+✅ Responsive Theme System (Dark/Light Mode)
+✅ Auto-Save Funktionalität
+✅ Vollbild-Präsentationsmodus
+
+© 2025 Bertrandt AG - Developed by M.Mayer, O.Bohachevska, A.Gaurav, AI assistance
 """
 import sys
 import os
