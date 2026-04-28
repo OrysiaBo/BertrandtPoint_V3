@@ -1,5 +1,6 @@
-Dynamic Messe Stand V4 - Hauptanwendung С ВЕБ-СЕРВЕРОМ
-Bertrandt Interactive Display System mit Remote-Zugriff
+
+BPoint_V3 - Hauptanwendung with WebServer
+Interactive Display System mit Remote-Zugriff
 
 Project Lead Developer: Marvin Mayer, Orysia Bohachevska, Akash Guarav
 AI Assistant: Claude (Anthropic)
